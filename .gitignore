@@ -22,7 +22,7 @@ env/
 *.temp
 
 # Large/generated dataset files
-# datasets/data
-# datasets/*_cleaned.txt
-# datasets/news_1_text_cleaned.txt
-# datasets/quaran_cleaned.txt
+datasets/data
+datasets/*_cleaned.txt
+datasets/news_1_text_cleaned.txt
+datasets/quaran_cleaned.txt
