@@ -1,0 +1,9 @@
+Domain Adaptation Summary
+=========================
+
+Hardest domain: news
+Base PPL of hardest domain: 931.2053
+Adapted PPL of hardest domain: 937.2705
+PPL decreased: False
+
+Interpretation: the adapted model gives extra weight to training text from the hardest domain without using its test set. If PPL decreased, the added in-domain syllable patterns likely made the model better matched to that domain. If PPL did not decrease, the fallback n-gram model may already have enough coverage from the general corpus, or the held-out test text may differ from the extra domain training data.

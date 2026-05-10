@@ -1,0 +1,4 @@
+domain,ppl,token_count,backend
+news,937.2705,200,kenlm
+proverb,805.1281,200,kenlm
+religious,885.2744,200,kenlm

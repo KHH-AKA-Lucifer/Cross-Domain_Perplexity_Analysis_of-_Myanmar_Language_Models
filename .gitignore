@@ -26,3 +26,11 @@ datasets/data
 datasets/*_cleaned.txt
 datasets/news_1_text_cleaned.txt
 datasets/quaran_cleaned.txt
+datasets/mypos-ver.3.0.shuf.n.txt
+
+# Assignment-generated corpora and models
+data/cleaned/*.txt
+data/tokenized/
+data/train/
+data/test/
+models/
